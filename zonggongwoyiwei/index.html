@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻我以为只是游戏_互动剧情解读_角色设定攻略</title>
+<meta name="description" content="总攻我以为只是游戏主题站，深度解读互动剧情、角色设定与关键选择攻略，收录玩家点评、剧情解析与更新资讯，助你理清脉络。">
+<meta name="keywords" content="总攻,我以为只是游戏,互动剧情,角色设定,剧情攻略">
+<meta name="author" content="总攻我以为只是游戏">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="总攻我以为只是游戏_互动剧情解读_角色设定攻略">
+<meta property="og:description" content="总攻我以为只是游戏主题站，深度解读互动剧情、角色设定与关键选择攻略。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-dark:#3a2bd6;
+  --brand-light:#ecebff;
+  --accent:#ff6b9a;
+  --ink:#1b1b2f;
+  --ink-soft:#4a4a63;
+  --line:#e3e2f0;
+  --bg:#f7f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(48,42,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.1rem}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);color:var(--brand-dark);
+  border:none;border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.93rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+
+/* 首屏 */
+.hero{
+  background:radial-gradient(1200px 500px at 85% -10%,#dfdcff 0%,transparent 60%),
+             linear-gradient(180deg,#ffffff 0%,#f3f2ff 100%);
+  padding:3.2rem 0 3.6rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand-dark);background:var(--brand-light);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero h1{font-size:2.2rem;line-height:1.35;margin:.2rem 0 .9rem;font-weight:800}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.25rem;border-radius:999px;font-weight:700;
+  font-size:.93rem;border:2px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-light)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light);text-decoration:none}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #e7e6f7;background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用区块 */
+section{padding:3rem 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head h2{font-size:1.55rem;margin:.2rem 0 .5rem;font-weight:800}
+.section-head p{margin:0;color:var(--ink-soft)}
+.section-tag{font-size:.78rem;font-weight:800;letter-spacing:1.4px;color:var(--accent)}
+
+/* 关键词释义 */
+.def-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.def-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 12px rgba(48,42,120,.05);transition:.25s;
+}
+.def-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.def-card h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.def-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.93rem;color:var(--ink);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{color:var(--ink-soft);font-size:.92rem;padding:.6rem 0}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6d3ff}
+.card img{aspect-ratio:16/10;object-fit:cover;background:#eee}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body .tag-line{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:.6px}
+.card-body h3{font-size:1.02rem;margin:.35rem 0 .5rem;line-height:1.5}
+.card-body p{margin:0 0 1rem;color:var(--ink-soft);font-size:.9rem;flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .72rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffeaf1;border-color:#ffc3d6;color:#d43a73}
+.icon-btn.saved{background:var(--brand-light);border-color:#c9c4ff;color:var(--brand-dark)}
+
+/* 时间线 */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.4rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px #ecebff;
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+/* 攻略表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.86rem}
+tbody tr:hover{background:#fafaff}
+tbody tr:last-child td{border-bottom:none}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#fafaff}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:.25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a-inner{padding:0 1.1rem 1rem}
+
+/* 评论区 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;max-width:860px}
+.comment-box h3{margin:0 0 .8rem;font-size:1.02rem}
+.comment-list{display:grid;gap:.9rem;margin-bottom:1rem}
+.comment{display:flex;gap:.8rem}
+.avatar{width:38px;height:38px;border-radius:50%;flex:none;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.comment .meta{font-size:.8rem;color:var(--ink-soft)}
+.comment p{margin:.2rem 0 0;font-size:.93rem}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1 1 220px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+}
+
+/* 页脚 */
+.site-footer{background:#1b1b2f;color:#c9c9e2;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#b4b4d0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#d6d4ff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#9c9cbe;text-align:center}
+
+/* Toast & Back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1b1b2f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  transition:.28s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .def-grid{grid-template-columns:repeat(2,1fr)}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow)}
+  .main-nav.open{max-height:340px}
+  .main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem;gap:.1rem}
+  .main-nav a{padding:.6rem .7rem}
+  .hero{padding:2.2rem 0 2.4rem}
+  .hero h1{font-size:1.7rem}
+  section{padding:2.2rem 0}
+  .def-grid,.card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero h1{font-size:1.45rem}
+  .section-head h2{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="总攻我以为只是游戏 首页">
+      <span class="logo-mark" aria-hidden="true">总</span>
+      总攻我以为只是游戏
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#meaning">主题释义</a></li>
+        <li><a href="#stories">剧情档案</a></li>
+        <li><a href="#guide">选择攻略</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">玩家讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">互动剧情 · 角色设定 · 选择解析</span>
+        <h1 id="heroTitle"><span>总攻我以为只是游戏</span>，直到剧情开始改写</h1>
+        <p class="lead">“总攻我以为只是游戏”之所以让人反复回味，在于它把轻挑的开场与沉重的选择绑在一起。这里整理剧情脉络、角色关系、关键分支与玩家自发的解读，帮你在每一次点击前多一分从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">查看剧情档案</a>
+          <a class="btn btn-ghost" href="#guide">阅读选择攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>48</strong><span>条剧情档案</span></div>
+          <div><strong>126</strong><span>处分支节点</span></div>
+          <div><strong>9</strong><span>位核心角色</span></div>
+          <div><strong>2026</strong><span>年度更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/id/1050/960/720" alt="总攻我以为只是游戏主题插画：屏幕前的手柄与剧情分支线路图" loading="eager" width="960" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <section id="meaning" aria-labelledby="meaningTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">主题释义</span>
+        <h2 id="meaningTitle">“总攻我以为只是游戏”讲了什么</h2>
+        <p>它既是一句玩家常挂在嘴边的感叹，也是一条被反复拆解的故事线。下面从三个角度解释它为何能同时装下轻松、悬念与情绪重量。</p>
+      </div>
+      <div class="def-grid">
+        <article class="def-card">
+          <h3>开场的轻巧假象</h3>
+          <p>故事最初以“只是游戏”的姿态出现：界面轻松、语气调侃，连主角都把规则当成玩笑。可当第一枚不可撤回的选择亮起，总攻本以为只是游戏的判断开始失效，掌控感从指尖慢慢滑走。</p>
+        </article>
+        <article class="def-card">
+          <h3>选择即立场</h3>
+          <p>每一个分支都在问同一件事：你要不要为自己的判断负责。所谓总攻，并非谁压过谁，而是在一次次对话里，把关系推进到无法假装没发生的位置。玩家于是从旁观者变成了共犯。</p>
+        </article>
+        <article class="def-card">
+          <h3>留白的余味</h3>
+          <p>真正被记住的往往不是结局，而是那些没有明说的停顿。我以为只是游戏这句台词反复出现，像提醒也像自嘲，让整段剧情在结束后仍保留可以继续讨论的空间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">剧情档案</span>
+        <h2 id="storiesTitle">按标签检索你关心的故事线</h2>
+        <p>输入关键词或点击标签，即可在下方档案中即时筛选。每条档案都标注了所属线索与推荐阅读顺序。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="sr-only" for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索剧情档案</label>
+        <input id="searchInput" type="search" placeholder="搜索角色、线索或关键词，例如“总攻”">
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn active" type="button" data-tag="all">全部</button>
+          <button class="tag-btn" type="button" data-tag="主线">主线</button>
+          <button class="tag-btn" type="button" data-tag="角色">角色</button>
+          <button class="tag-btn" type="button" data-tag="伏笔">伏笔</button>
+          <button class="tag-btn" type="button" data-tag="结局">结局</button>
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的档案，换个关键词或标签再试试。</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="主线" data-key="总攻 开场 序章 游戏规则">
+          <img src="https://picsum.photos/id/1074/640/400" alt="总攻我以为只是游戏序章：主角第一次点击选择按钮的场景" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag-line">主线 · 序章</span>
+            <h3>序章：谁在定义这场游戏</h3>
+            <p>开篇用最轻的语气抛出最重的问题。总攻我以为只是游戏的念头在此刻出现，也为后续所有反转埋下第一条线索。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="128"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="角色" data-key="角色 关系 对话 选择 共犯">
+          <img src="https://picsum.photos/id/1011/640/400" alt="总攻我以为只是游戏角色关系图谱：两名角色面对面交谈的画面" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag-line">角色 · 关系</span>
+            <h3>当对话不再只是台词</h3>
+            <p>两位核心角色的每次交谈都在重新丈量距离。玩家选项会改变他们提及往事的顺序，而这些顺序恰好决定谁先说出真话。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="96"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="伏笔" data-key="伏笔 细节 台词 回看">
+          <img src="https://picsum.photos/id/1043/640/400" alt="总攻我以为只是游戏伏笔解析：桌面上散落的手写笔记与线索卡" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag-line">伏笔 · 细节</span>
+            <h3>三处被忽略的回看线索</h3>
+            <p>第二次推进时，背景音里的一句低语会与序章吻合。许多人以为只是环境音，实际却是理解总攻立场的关键提示。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="212"><span aria-hidden="true">♥</span> <span class="num">212</span></button>
+              <button class="icon-btn save-btn" type="button"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="结局" data-key="结局 分支 结局选择">
+          <img src="https://picsum.photos/id/1039/640/400" alt="总攻我以为只是游戏多结局分支示意：岔路口延伸出的三条路径" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag-line">结局 · 分支</span>
+            <h3>三条结局的代价各不相同</h3>
+            <p>温柔结局保留了体面，却回避了核心问题；坦白结局揭开真相，也带来第二次失去。选择之前，先看清自己愿意承担哪一种重。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="174"><span aria-hidden="true">♥</span> <span class="num">174</span></button>
+              <button class="icon-btn save-btn" type="button"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="主线" data-key="总攻 视角 掌控 反转">
+          <img src="https://picsum.photos/id/1025/640/400" alt="总攻我以为只是游戏主旨解析：人物立于分岔楼梯前的背面剪影" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag-line">主线 · 视角</span>
+            <h3>总攻不是命令，而是承接</h3>
+            <p>故事最终证明，掌控感来自能否替对方接住最不体面的那一面。总攻我以为只是游戏的轻率判断，在这里被认真拆开。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="143"><span aria-hidden="true">♥</span> <span class="num">143</span></button>
+              <button class="icon-btn save-btn" type="button"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="角色" data-key="配角 立场 动机">
+          <img src="https://picsum.photos/id/1062/640/400" alt="总攻我以为只是游戏配角动机分析：窗边沉思的人物侧影" loading="lazy" width="640" height="400">
+          <div class="card-body">
+            <span class="tag-line">角色 · 动机</span>
+            <h3>被低估的配角，藏着最狠的立场</h3>
+            <p>他每次退场都恰好在关键节点前一步。回看时会发现，所有看似偶然的沉默，都在替某个未曾出场的人挡下追问。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="88"><span aria-hidden="true">♥</span> <span class="num">88</span></button>
+              <button class="icon-btn save-btn" type="button"><span aria-hidden="true">☆</span> <span>收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">选择攻略</span>
+        <h2 id="guideTitle">关键节点怎么选，后果提前知道</h2>
+        <p>下表列出六个高频分歧点。攻略只说明代价与走向，不做替代判断；真正的选择仍然属于亲自推进剧情的人。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">总攻我以为只是游戏关键选择节点与后果对照表</caption>
+          <thead>
+            <tr><th scope="col">节点</th><th scope="col">选项倾向</th><th scope="col">短期影响</th><th scope="col">长期走向</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>序章·第一次表态</td><td>轻松应付 / 认真回应</td><td>对话语气变化，信息量增减</td><td>决定后续谁先透露关键记忆</td></tr>
+            <tr><td>第二章·是否追问</td><td>继续试探 / 主动收手</td><td>关系温度短暂下降或上升</td><td>影响坦白线能否开启</td></tr>
+            <tr><td>第三章·站队时刻</td><td>偏向掌控 / 偏向共担</td><td>角色态度明显分化</td><td>与两条主结局强绑定</td></tr>
+            <tr><td>第四章·隐瞒与否</td><td>替对方隐瞒 / 直接摊牌</td><td>张力集中爆发</td><td>解锁不同的回看线内容</td></tr>
+            <tr><td>第五章·独处选择</td><td>留下 / 离开</td><td>触发限时对话</td><td>决定收束旁白由谁讲述</td></tr>
+            <tr><td>终章·最后一句</td><td>承认 / 保留</td><td>结局前最后一段独白</td><td>解锁隐藏尾声或常规尾声</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-soft);font-size:.93rem">建议首次推进时不要查表，先按直觉走下去；二周目再用这份对照复盘。总攻我以为只是游戏最完整的体验，恰恰来自第一次的误判与之后的恍然。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">动态资讯</span>
+        <h2 id="newsTitle">近期更新与剧情讨论动态</h2>
+        <p>整理自玩家社群的公开讨论与版本说明，按时间倒序排列，方便快速了解最近在聊什么。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>尾声语音包上线，新增两段独白</h3>
+          <p>更新为坦白结局补入两段独白，补足了此前略显仓促的情绪过渡。有玩家注意到，独白里重复了序章的那句轻率玩笑，形成首尾呼应。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>支线角色资料补充，动机更清晰</h3>
+          <p>配角资料卡增补了退场时间线的说明，解释了他为何总在关键节点前一步离开。许多此前被认为是漏洞的细节，如今都能对上。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026-10-30</time>
+          <h3>玩家自发整理“总攻”关键词图谱</h3>
+          <p>社区以“总攻我以为只是游戏”为核心词，梳理出十二条互相咬合的线索，并标注了各自出现章节，成为新读者入坑的快捷入口。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026-10-08</time>
+          <h3>限时回看活动开启，旧选项可重走</h3>
+          <p>活动期间可重走已完成节点，方便对比不同分支的台词差异。官方提示：部分差异只体现在语气词与停顿处，需要留意细节。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问答</span>
+        <h2 id="faqTitle">第一次接触，先看这几条</h2>
+        <p>点击问题即可展开答案，涵盖入门顺序、选项后果与回看建议。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没接触过，应该从哪条线开始？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">建议先走主线序章，不要提前查看分支图。总攻我以为只是游戏的前期体验建立在“误判”之上，第一次的直觉判断比攻略更重要，二周目再回看对照表更合适。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">选错会不会导致无法回看关键内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">主要结局一旦确定会锁定部分对话，但回看线允许重走已完成节点。若想比较差异，建议在第三章站队前留一次存档，那之后的走向分化最明显。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧情里的“总攻”到底指什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">它更多是一种关系里的自我定位，而非权力排名。剧情反复用这个词自嘲，其实在问：你有没有准备好替对方承担后果。看到终章再回望，会有另一层理解。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">有没有必须注意的隐藏线索？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">三处：序章背景低语、第二章未点开的旧消息、第四章对方停顿的时长。这三处信息量最大，但都不影响主线推进，属于愿意细看才拿得到的额外理解。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" aria-labelledby="talkTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">玩家讨论</span>
+        <h2 id="talkTitle">大家怎么说</h2>
+        <p>以下为玩家公开留言整理，欢迎补充你自己的阅读顺序与判断依据。</p>
+      </div>
+      <div class="comment-box">
+        <h3>最新留言</h3>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <div class="meta">林小满 · 2026-11-30</div>
+              <p>最开始真的以为只是随便点点，直到第三章才发现先前所有玩笑都在算总账。总攻我以为只是游戏的这句台词，到后面听一次酸一次。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div>
+              <div class="meta">周末不加班 · 2026-11-25</div>
+              <p>按攻略走了一遍坦白线，确实信息更完整，但情感上更痛。建议先凭直觉走一遍，二周目再补真相，顺序反过来会少很多惊喜。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div>
+              <div class="meta">陈默 · 2026-11-18</div>
+              <p>把背景低语重听了三遍才对上序章，做得很细。这篇档案里的伏笔标注帮了大忙，省了不少来回找的时间。</p>
+            </div>
+          </div>
+        </div>
+        <form class="comment-form" id="commentForm">
+          <label for="commentName" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">昵称</label>
+          <input id="commentName" type="text" placeholder="昵称" maxlength="20" required>
+          <label for="commentText" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">留言内容</label>
+          <input id="commentText" type="text" placeholder="说说你的选择与看法" maxlength="120" required>
+          <button class="btn btn-primary" type="submit">发布留言</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>总攻我以为只是游戏</h3>
+      <p>专注互动剧情的角色设定、分支解析与玩家讨论整理，内容持续更新，帮助每一次选择都更有依据。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#meaning">主题释义</a></li>
+        <li><a href="#stories">剧情档案</a></li>
+        <li><a href="#guide">选择攻略</a></li>
+        <li><a href="#news">动态资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>更多入口</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">玩家讨论</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© 2026 总攻我以为只是游戏 · 互动剧情解读与角色设定攻略站</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"总攻我以为只是游戏",
+  "url":"https://example.com/",
+  "description":"总攻我以为只是游戏主题站，深度解读互动剧情、角色设定与关键选择攻略。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"总攻我以为只是游戏"
+  },
+  "mainEntity":{
+    "@type":"FAQPage",
+    "mainEntity":[
+      {"@type":"Question","name":"完全没接触过，应该从哪条线开始？","acceptedAnswer":{"@type":"Answer","text":"建议先走主线序章，不要提前查看分支图，二周目再回看对照表。"}},
+      {"@type":"Question","name":"选错会不会导致无法回看关键内容？","acceptedAnswer":{"@type":"Answer","text":"主要结局确定后会锁定部分对话，但回看线允许重走已完成节点。"}},
+      {"@type":"Question","name":"剧情里的总攻到底指什么？","acceptedAnswer":{"@type":"Answer","text":"它更多是一种关系里的自我定位，而非权力排名。"}}
+    ]
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'), toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},1800);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.querySelector('.nav-toggle'), nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var key=(card.getAttribute('data-key')||'').toLowerCase();
+      var title=(card.querySelector('h3')?card.querySelector('h3').textContent:'').toLowerCase();
+      var tagOk=(activeTag==='all'||tag===activeTag);
+      var keyOk=(!q||key.indexOf(q)>-1||title.indexOf(q)>-1);
+      var show=tagOk&&keyOk;
+      card.style.display=show?'':'none';
+      if(show)count++;
+    });
+    emptyTip.hidden=count>0;
+  }
+  searchInput.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active')});
+      btn.classList.add('active');
+      activeTag=btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?base+1:base;
+      showToast(liked?'已点赞':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.querySelector('span:last-child').textContent=saved?'已收藏':'收藏';
+      btn.querySelector('span:first-child').textContent=saved?'★':'☆';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var panel=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?panel.scrollHeight+'px':'0';
+    });
+  });
+
+  /* 留言发布 */
+  var form=document.getElementById('commentForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim()||'匿名玩家';
+    var text=document.getElementById('commentText').value.trim();
+    if(!text)return;
+    var wrap=document.createElement('div');
+    wrap.className='comment';
+    var av=document.createElement('span');
+    av.className='avatar';av.textContent=name.charAt(0);av.setAttribute('aria-hidden','true');
+    var box=document.createElement('div');
+    var meta=document.createElement('div');
+    meta.className='meta';
+    meta.textContent=name+' · 刚刚';
+    var p=document.createElement('p');
+    p.textContent=text;
+    box.appendChild(meta);box.appendChild(p);
+    wrap.appendChild(av);wrap.appendChild(box);
+    var list=document.getElementById('commentList');
+    list.insertBefore(wrap,list.firstChild);
+    form.reset();
+    showToast('留言已发布');
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
