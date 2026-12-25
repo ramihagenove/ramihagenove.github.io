@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本vs中国vs韩国vs欧洲_亚洲美学对比_全球设计趋势</title>
+<meta name="description" content="日本vs中国vs韩国vs欧洲四地美学与产品设计对比：从审美基因、工艺逻辑到当代趋势，看清亚洲与欧洲风格差异与融合。">
+<meta name="keywords" content="日本vs中国vs韩国vs欧洲,亚洲美学对比,全球设计趋势,东方美学,欧洲设计">
+<link rel="canonical" href="https://www.orientwest-studio.com/">
+<meta property="og:title" content="日本vs中国vs韩国vs欧洲_亚洲美学对比_全球设计趋势">
+<meta property="og:description" content="日本vs中国vs韩国vs欧洲四地美学与产品设计对比：从审美基因、工艺逻辑到当代趋势，看清风格差异与融合。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f6b;
+  --brand-dark:#154049;
+  --brand-light:#2f8a9a;
+  --accent:#c8763c;
+  --accent-soft:#e8a979;
+  --ink:#17262b;
+  --ink-soft:#42585f;
+  --line:#d9e2e4;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,64,73,.08);
+  --shadow-hover:0 14px 36px rgba(21,64,73,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px;border-radius:6px;}
+.container{width:92%;max-width:1180px;margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.01em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:32px;height:32px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:#e6f2f4;color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(115deg,var(--brand-dark) 0%,var(--brand) 48%,#3c7f8c 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(232,169,121,.5),rgba(232,169,121,0) 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.65rem);line-height:1.3;margin:.4rem 0 1rem;font-weight:800;}
+.hero p{font-size:1rem;color:#d8ebee;margin:0 0 1.6rem;max-width:52ch;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:99px;color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(200,118,60,.35);}
+.btn-primary:hover{background:#d98a4f;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-figure{
+  border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{font-size:.78rem;padding:.5rem .8rem;background:rgba(0,0,0,.22);color:#e5f1f3;}
+
+/* Sections */
+section{padding:3.4rem 0;}
+.sec-head{max-width:64ch;margin-bottom:1.8rem;}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .6rem;font-weight:800;color:var(--brand-dark);
+  line-height:1.35;
+}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.sec-tag{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;}
+
+/* Overview cards */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bcdadf;}
+.card h3{margin:.2rem 0 .4rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.flag-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:.86rem;letter-spacing:.02em;margin-bottom:.6rem;
+}
+.c-jp{background:linear-gradient(135deg,#c94a4a,#e1746f);}
+.c-cn{background:linear-gradient(135deg,#b53b3b,#d95f5f);}
+.c-kr{background:linear-gradient(135deg,#3b6bb5,#5b8ad9);}
+.c-eu{background:linear-gradient(135deg,#2f6d52,#5c9c7c);}
+
+/* Compare table */
+.compare-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card);}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:.92rem;}
+caption{caption-side:top;text-align:left;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-dark);background:#eef6f7;border-bottom:1px solid var(--line);}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+thead th{background:#f7fbfc;color:var(--brand-dark);font-weight:800;position:sticky;top:0;}
+tbody tr:hover{background:#f3fafb;}
+tbody tr:nth-child(even){background:#fafdfd;}
+td:first-child{font-weight:700;color:var(--brand-dark);white-space:nowrap;}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:99px;font-size:.86rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.1rem;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 220px;padding:.62rem .9rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-row input::placeholder{color:#7c9198;}
+.note{font-size:.85rem;color:var(--ink-soft);margin:.2rem 0 0;}
+
+/* Detail grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.detail-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.detail-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.detail-card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.detail-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.detail-body h3{margin:.15rem 0 .45rem;font-size:1.02rem;color:var(--brand-dark);}
+.detail-body p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.badge{display:inline-block;font-size:.74rem;font-weight:800;color:var(--brand);background:#e6f2f4;padding:.2rem .6rem;border-radius:99px;margin-bottom:.35rem;}
+.card-actions{display:flex;gap:.5rem;align-items:center;}
+.act-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.36rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.32rem;
+}
+.act-btn:hover{border-color:var(--accent-soft);color:var(--accent);}
+.act-btn.liked{background:#fff1e8;border-color:var(--accent-soft);color:var(--accent);}
+.act-btn.saved{background:#e6f2f4;border-color:var(--brand-light);color:var(--brand-dark);}
+
+/* Trends / timeline */
+.trends{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.trend{
+  background:linear-gradient(180deg,#ffffff 0%,#f2f9fa 100%);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+}
+.trend .year{font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--accent);}
+.trend h3{font-size:1rem;margin:.35rem 0 .4rem;color:var(--brand-dark);}
+.trend p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.7rem;max-width:900px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f3fafb;}
+.faq-q .sign{color:var(--accent);font-size:1.15rem;font-weight:800;transition:transform .2s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#336f7d);
+  color:#fff;border-radius:20px;padding:2.2rem 1.8rem;
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 44px rgba(21,64,73,.24);
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem);}
+.cta p{margin:0;color:#cfe6ea;font-size:.94rem;max-width:56ch;}
+
+/* Footer */
+.site-footer{background:#102a31;color:#b9ced2;padding:2.6rem 0 1.6rem;margin-top:1.5rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9c2c7;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#c4d9dd;}
+.site-footer a:hover{color:var(--accent-soft);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#89a5ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#102a31;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(21,64,73,.3);opacity:0;pointer-events:none;transition:all .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .trends{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 28px rgba(21,64,73,.12);
+    display:none;padding:.5rem 0;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;}
+  .main-nav a{padding:.75rem 5%;border-radius:0;border-bottom:1px solid #eef4f5;}
+  .hero{padding:2.8rem 0 3.2rem;}
+  section{padding:2.4rem 0;}
+  .grid-4{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:1fr;}
+  .trends{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{padding:1.6rem 1.2rem;}
+  .header-inner{position:relative;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="mark">四</span>日本vs中国vs韩国vs欧洲</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">风格概览</a></li>
+        <li><a href="#compare">横向对比</a></li>
+        <li><a href="#cases">代表案例</a></li>
+        <li><a href="#trends">趋势观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">美学对比研究 · 2026 更新</span>
+        <h1>日本vs中国vs韩国vs欧洲：四种美学路径的当代对照</h1>
+        <p>当设计的竞争从产品性能转向体验质感，日本vs中国vs韩国vs欧洲的横向对比就成为理解全球消费审美的一把钥匙。本文从材料、色彩、工艺与情绪四个维度，拆解四地风格的成因、优势与边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#compare">查看对比表</a>
+          <a class="btn btn-ghost" href="#cases">浏览代表案例</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1200&q=70" alt="日本京都传统木构建筑与现代极简设计风格的对照场景" loading="eager" width="1200" height="900">
+        <figcaption>日本风格常以留白、木材质与秩序感作为视觉锚点</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Overview</span>
+        <h2>四种美学基因：日本vs中国vs韩国vs欧洲的起点不同</h2>
+        <p>把日本vs中国vs韩国vs欧洲放在同一张坐标轴上，会发现它们并不是简单的“谁更好”，而是各自从不同的文化母题出发：日本谈秩序与克制，中国谈宏大与叙事，韩国谈潮流与情绪密度，欧洲谈工艺史与批判性。理解起点，才能看懂当下所有风格差异。</p>
+      </div>
+      <div class="grid-4">
+        <article class="card">
+          <span class="flag-icon c-jp">JP</span>
+          <h3>日本：克制的秩序</h3>
+          <p>强调留白、比例与材料本真。日本风格的判断标准往往不是“多”，而是每一个元素是否必要。木、纸、陶与柔和漫射光构成稳定基调，适合安静、低干扰的使用场景。</p>
+        </article>
+        <article class="card">
+          <span class="flag-icon c-cn">CN</span>
+          <h3>中国：叙事的厚度</h3>
+          <p>偏重场景感与文化符号的再诠释。中国的当代表达擅长把传统纹样、色彩体系转化为大尺度的空间叙事，视觉信息密集，情绪外放，强调“被看见”的存在感。</p>
+        </article>
+        <article class="card">
+          <span class="flag-icon c-kr">KR</span>
+          <h3>韩国：情绪的密度</h3>
+          <p>以高饱和、快节奏与强社交属性见长。韩国的设计语言紧贴内容传播逻辑，强调第一眼的情绪冲击与可分享性，在年轻消费群体中拥有极快的迭代速度。</p>
+        </article>
+        <article class="card">
+          <span class="flag-icon c-eu">EU</span>
+          <h3>欧洲：工艺的传承</h3>
+          <p>依托深厚的工艺史与设计批评传统，欧洲风格重视结构与材料的诚实表达，强调可持续与长期主义，常以克制的形式承载复杂的工程与制造逻辑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Comparison</span>
+        <h2>日本vs中国vs韩国vs欧洲：六个维度的横向对比</h2>
+        <p>以下对比表把日本vs中国vs韩国vs欧洲放在一致的评价框架中，便于快速定位差异。它并非绝对结论，而是帮助你在选品、选材与品牌定位时建立参照系。</p>
+      </div>
+      <div class="compare-wrap">
+        <table>
+          <caption>日本 vs 中国 vs 韩国 vs 欧洲：风格差异速览表</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比维度</th>
+              <th scope="col">日本</th>
+              <th scope="col">中国</th>
+              <th scope="col">韩国</th>
+              <th scope="col">欧洲</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>色彩倾向</td>
+              <td>低饱和、自然灰阶、暖中性色</td>
+              <td>传统色系再设计，红金与青绿并存</td>
+              <td>高饱和撞色，粉彩与荧光并重</td>
+              <td>矿物色与大地色，强调材料本色</td>
+            </tr>
+            <tr>
+              <td>形式语言</td>
+              <td>比例精算、留白、极简几何</td>
+              <td>叙事化场景、大尺度构图</td>
+              <td>强符号、强节奏、强情绪</td>
+              <td>结构诚实、功能先于装饰</td>
+            </tr>
+            <tr>
+              <td>材料偏好</td>
+              <td>木、纸、陶、棉麻、哑光金属</td>
+              <td>竹、漆、丝绸、石材与金属混搭</td>
+              <td>塑料、亮面金属、透明材质</td>
+              <td>实木、皮革、石材、再生材料</td>
+            </tr>
+            <tr>
+              <td>工艺逻辑</td>
+              <td>细节收敛，追求无痕接缝</td>
+              <td>手工记忆与大规模制造并行</td>
+              <td>高速打样，供应链响应快</td>
+              <td>长周期精工，重视工匠传承</td>
+            </tr>
+            <tr>
+              <td>情绪表达</td>
+              <td>安静、克制、内敛</td>
+              <td>热烈、厚重、有戏剧性</td>
+              <td>外放、轻快、有感染力</td>
+              <td>理性、沉稳、带批判视角</td>
+            </tr>
+            <tr>
+              <td>适用场景</td>
+              <td>静心空间、日常器物、耐看型消费</td>
+              <td>节庆场景、文化展示、品牌叙事</td>
+              <td>社交传播、年轻潮流、快节奏零售</td>
+              <td>长期使用、耐用型产品、高端定制</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Case Library</span>
+        <h2>日本vs中国vs韩国vs欧洲：可筛选的代表案例</h2>
+        <p>下面的案例库按地域与关键词筛选，帮助你在日本vs中国vs韩国vs欧洲四个方向之间快速定位兴趣点。点击标签切换，或输入关键词即时过滤结果。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="caseSearch" placeholder="输入关键词筛选，例如：极简、色彩、工艺、可持续" aria-label="筛选案例">
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="jp">日本</button>
+        <button class="chip" data-filter="cn">中国</button>
+        <button class="chip" data-filter="kr">韩国</button>
+        <button class="chip" data-filter="eu">欧洲</button>
+      </div>
+      <p class="note" id="filterNote" aria-live="polite">当前显示全部 6 个案例</p>
+
+      <div class="grid-3" id="caseGrid" style="margin-top:1rem;">
+        <article class="detail-card" data-region="jp" data-tags="极简 木 留白 工艺">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=70" alt="日本极简木质室内空间与柔和自然光的对比案例" loading="lazy" width="900" height="560">
+          <div class="detail-body">
+            <span class="badge">日本 · 极简</span>
+            <h3>木质空间里的比例练习</h3>
+            <p>以木梁、纸面与漫射光构成基础层次，家具轮廓收敛到必要程度。日本方向的案例往往经得起长时间观看，适合需要稳定情绪的空间。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">128</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail-card" data-region="cn" data-tags="传统 色彩 叙事 纹样">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="中国当代设计中对传统建筑与色彩体系的再诠释场景" loading="lazy" width="900" height="560">
+          <div class="detail-body">
+            <span class="badge">中国 · 叙事</span>
+            <h3>把传统符号翻译成当代场景</h3>
+            <p>以青绿与朱红为锚点，通过大尺度构图形成视觉段落。中国方向的优势在于故事密度高，能在短时间内建立品牌记忆。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">96</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail-card" data-region="kr" data-tags="潮流 色彩 社交 材质">
+          <img src="https://images.unsplash.com/photo-1557682250-33bd709cbe85?auto=format&fit=crop&w=900&q=70" alt="韩国高饱和色彩与透明材质结合的潮流设计案例" loading="lazy" width="900" height="560">
+          <div class="detail-body">
+            <span class="badge">韩国 · 情绪</span>
+            <h3>高饱和色彩的传播效率</h3>
+            <p>粉彩与荧光撞色被大量使用，透明与亮面材质增强镜头表现力。韩国方向的案例天然适配社交平台，迭代速度快，但耐久感相对有限。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">154</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail-card" data-region="eu" data-tags="工艺 可持续 结构 耐用">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="欧洲工坊式空间中的实木与金属结构工艺细节" loading="lazy" width="900" height="560">
+          <div class="detail-body">
+            <span class="badge">欧洲 · 工艺</span>
+            <h3>结构诚实与长期主义</h3>
+            <p>欧洲方向把材料本色与结构逻辑放在显性位置，减少多余装饰。它的价值在于耐用与可持续，适合强调生命周期成本的品牌主张。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">112</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail-card" data-region="jp" data-tags="工艺 陶 克制 细节">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=70" alt="日本陶器与手工质感的桌面陈设细节展示" loading="lazy" width="900" height="560">
+          <div class="detail-body">
+            <span class="badge">日本 · 器物</span>
+            <h3>细节收敛中的手工温度</h3>
+            <p>器物表面保留手作痕迹，但整体形态高度克制。日本方向在“可感知的手工”与“不可见的标准化”之间找到了平衡点。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">87</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="detail-card" data-region="cn" data-tags="文化 空间 叙事 创新">
+          <img src="https://images.unsplash.com/photo-1528728329032-2972f65dfb3f?auto=format&fit=crop&w=900&q=70" alt="中国当代文化空间中以光影组织叙事的展示场景" loading="lazy" width="900" height="560">
+          <div class="detail-body">
+            <span class="badge">中国 · 文化空间</span>
+            <h3>光影组织的叙事节奏</h3>
+            <p>以光为线索划分空间层次，让展示内容自带推进关系。中国方向的案例在对外传播与品牌形象建立中具备很强的表现力。</p>
+            <div class="card-actions">
+              <button class="act-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">73</span></button>
+              <button class="act-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="trends">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Trend Watch</span>
+        <h2>日本vs中国vs韩国vs欧洲：正在发生的四个融合趋势</h2>
+        <p>过去十年，日本vs中国vs韩国vs欧洲之间的边界正在变得模糊。真正的竞争不再是风格输出，而是谁能把不同美学的优点组合成更高效、更耐用的产品语言。</p>
+      </div>
+      <div class="trends">
+        <div class="trend">
+          <span class="year">趋势 01</span>
+          <h3>克制与情绪的混搭</h3>
+          <p>日本方向的低干扰底色正在与韩国方向的高情绪点缀结合，形成更易传播但不吵闹的视觉配方。</p>
+        </div>
+        <div class="trend">
+          <span class="year">趋势 02</span>
+          <h3>传统符号的当代转译</h3>
+          <p>中国方向从复刻纹样转向提取结构，把叙事厚度转化为可规模化的模块语言，减少依赖手工细节。</p>
+        </div>
+        <div class="trend">
+          <span class="year">趋势 03</span>
+          <h3>可持续成为共同底线</h3>
+          <p>欧洲方向把材料可追溯与耐用性带入亚洲供应链，四方在环保材料的成本与性能上展开新一轮博弈。</p>
+        </div>
+        <div class="trend">
+          <span class="year">趋势 04</span>
+          <h3>本地化审美的再发现</h3>
+          <p>跨地域品牌开始为不同市场定制视觉节奏，日本vs中国vs韩国vs欧洲不再是对立选项，而是可被调用的组合模块。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于日本vs中国vs韩国vs欧洲的常见问题</h2>
+        <p>以下问题整理了读者在比较日本vs中国vs韩国vs欧洲时最常提出的疑问，点击标题展开回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日本vs中国vs韩国vs欧洲，哪个方向更适合做高端产品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>取决于你的价值主张。若以耐用与工艺传承为核心，欧洲方向更自然；若以耐看的日常质感为核心，日本方向更稳妥；中国的优势在叙事厚度与场景营造，韩国则更适合需要快速传播与情绪冲击的产品线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">四种风格能否混合使用而不显杂乱？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但要有主次。常见做法是以日本或欧洲方向作为骨架确定比例与材质，再用中国或韩国的色彩与符号做局部强调。混合失败通常不是因为风格冲突，而是因为没有建立清晰的视觉优先级。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么韩国方向看起来变化特别快？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>韩国方向高度依赖社交传播的反馈循环，设计迭代与内容发布节奏绑定。优势是响应快、话题性强，代价是生命周期的稳定性相对较低，需要品牌具备持续更新能力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中国风格在当代设计中最大的难点是什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>难在把文化符号从“装饰层”提升到“结构层”。直接使用纹样容易显得刻意，真正有效的方式是提取比例、色彩体系与空间关系，让传统成为方法而非贴图。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>持续跟踪日本vs中国vs韩国vs欧洲的风格变化</h2>
+          <p>我们会按月更新四地美学案例与对比解析，帮助你把握设计语言的迁移方向。点击下方按钮复制本页链接，便于后续查看。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#compare">回到对比表</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>日本vs中国vs韩国vs欧洲</h3>
+        <p>一个专注于四地美学与设计语言对照的内容站点，覆盖风格观察、材料工艺、案例解析与趋势讨论，为品牌与设计从业者提供稳定参照。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">风格概览</a></li>
+          <li><a href="#compare">横向对比</a></li>
+          <li><a href="#cases">代表案例</a></li>
+          <li><a href="#trends">趋势观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li>日本美学与器物观察</li>
+          <li>中国当代设计叙事</li>
+          <li>韩国潮流与社交设计</li>
+          <li>欧洲工艺与可持续</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本vs中国vs韩国vs欧洲 · 美学对照研究</span>
+      <span>最后更新：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本vs中国vs韩国vs欧洲",
+  "url":"https://www.orientwest-studio.com/",
+  "description":"日本vs中国vs韩国vs欧洲四地美学与产品设计对比，从审美基因、工艺逻辑到当代趋势，看清风格差异与融合。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"日本vs中国vs韩国vs欧洲 美学研究",
+    "url":"https://www.orientwest-studio.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 案例筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#caseGrid .detail-card');
+  var searchInput = document.getElementById('caseSearch');
+  var filterNote = document.getElementById('filterNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var region = card.getAttribute('data-region');
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchRegion = (currentFilter === 'all' || region === currentFilter);
+      var matchQuery = (!q || tags.indexOf(q) > -1 || text.indexOf(q) > -1);
+      var show = matchRegion && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = visible > 0
+      ? '当前显示 ' + visible + ' 个案例'
+      : '没有匹配的案例，请尝试其他关键词或切换标签';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
